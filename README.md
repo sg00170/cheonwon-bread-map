@@ -35,7 +35,7 @@ npm run dev
 
 ## Vercel 배포
 
-1. 이 저장소를 Vercel로 가져오고 Next.js 프리셋을 사용합니다.
+1. 이 저장소를 Vercel로 가져오고 Next.js 프리셋을 선택합니다. 빌드 설정에서 `Output Directory`의 `Override`를 꺼 두면 Vercel이 정적 내보내기 결과를 자동으로 찾습니다.
 2. 환경 변수 `NEXT_PUBLIC_NAVER_MAP_CLIENT_ID`에 공개 지도 클라이언트 ID를 설정합니다.
 3. 배포 후 공개 주소를 네이버 지도 애플리케이션의 허용 웹 주소에 등록합니다.
 
